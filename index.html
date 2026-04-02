@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <!-- Logo -->
+        <div class="logo">
+            <h1>My blog</h1>
+            <p class="logo_line">Exploring layouts</p>
+        </div>
+        <!-- Navigation menu -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main content -->
+    <main class="site-main">
+        <article class="blog-article">
+            <header class="article-header">
+                <h2>Semantic html</h2>
+                <div class="article-meta">
+                    <time datetime="31/03/2026">31 Martie 2026</time>
+                    <span class="author">by Adina</span>
+                    <span class="reading-time"> 5 min read</span>
+                </div>
+            </header>
+            <!-- Image -->
+            <figure class="featured-image">
+                <img src="" alt="semantic html illustration">
+                <figcaption>Structure of a web page</figcaption>
+            </figure>
+            <section class="article-content">
+                <h3>Introduction to semantic html</h3>
+                <p>Your mornings offer a unique opportunity to maximize brain function for the rest of the day. What you
+                    do (or don’t do) during the first 60–90 minutes after waking will influence your mood and cognitive
+                    performance over the following hours.</p>
+                <h3>Why we need to learn this?</h3>
+                <p>But the painful truth is: most people unknowingly sabotage their brains before 9 am and wonder why
+                    they’re unable to concentrate or feel stressed all the time.</p>
+                <blockquote>Within the first 30–45 minutes after waking, the Cortisol Awakening Response occurs. It’s a
+                    strong increase in your cortisol levels in the morning. A healthy Cortisol Awakening Response
+                    prepares you for the day ahead.
+                    <footer>--Web community</footer>
+                </blockquote>
+                <h3>What you can do instead:</h3>
+                <ul>
+                    <li><strong>Accesibility</strong> screen readers can navigate better</li>
+                    <li><strong>SEO</strong> Search engine optimization</li>
+                    <li><strong>Code reading</strong>Easier to understand</li>
+                    <li><strong>Clean</strong> css is more intuitive</li>
+                </ul>
+                <h3>Why it’s problematic:</h3>
+                <p>The strongest influence on your internal biological clock is light exposure. The light that enters
+                    your eyes stimulates a region in your brain called the suprachiasmatic nucleus (SCN). This region
+                    functions as a pacemaker for your brain and body, using light cues to set daily rhythms.</p>
+            </section>
+            <footer class="article-footer">
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>Accesibility</span>
+                    <span>layouts</span>
+                </div>
+                <div class="share">
+                    <p>Share this article:</p>
+                    <a href="#" class="share-btn">Facebook</a>
+                    <a href="#" class="share-btn">Linkedin</a>
+                    <a href="#" class="share-btn">Instagram</a>
+                </div>
+            </footer>
+        </article>
+        <aside class="sidebar">
+            <section class="author-bio">
+                <h3>About the author</h3>
+                <img src="" class="author-avatar" alt="poza autor">
+                <h4>Adina</h4>
+                <p>Despre mine o gramada de text </p>
+                <a href="#" class="btn-small">View profile</a>
+            </section>
+            <section class="recent-posts">
+                <h3>Recent posts</h3>
+                <ul>
+                    <li>
+                        <a href="#"> CSS grid</a>
+                        <time>28 March 2026</time>
+                    </li>
+                    <li>
+                        <a href="#"> Flexbox</a>
+                        <time>20 March 2026</time>
+                    </li>
+                    <li>
+                        <a href="#"> Position</a>
+                        <time>15 March 2026</time>
+                    </li>
+                </ul>
+            </section>
+            <section class="newsletter">
+                <h3>Sibscribe to newsletter</h3>
+                <p>Get weekly updates</p>
+                <form>
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </section>
+            <section class="categories">
+                <h3>Categories</h3>
+                <ul>
+                    <li>
+                        <a href="#">Html and css <span>(30)</span></a>
+                    </li>
+                    <li>
+                        <a href="#">Javascript<span>(20)</span></a>
+                    </li>
+                    <li>
+                        <a href="#">React <span>(15)</span></a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <!-- About column -->
+            <div class="footer-column">
+                <h4>About this blog</h4>
+                <p> learning resource for semantic html</p>
+            </div>
+            <!-- Quick links -->
+            <div class="footer-column">
+                <h4>Quick links</h4>
+                <ul>
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">About</a>
+                    </li>
+                    <li>
+                        <a href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <!-- Resource -->
+            <div class="footer-column">
+                <h4>Resource</h4>
+                <ul>
+                    <li>
+                        <a href="#">Mdn</a>
+                    </li>
+                    <li>
+                        <a href="#">W3 schools</a>
+                    </li>
+                    <li>
+                        <a href="#">Freecodecamp</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 My blog. all rights reserved </p>
+        </div>
+    </footer>
+</body>
+</html>
